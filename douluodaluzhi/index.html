@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斗罗大陆之涅荡大陆_斗罗大陆之涅荡大陆小说剧情_斗罗大陆之涅荡大陆魂师世界观</title>
+<meta name="description" content="斗罗大陆之涅荡大陆是斗罗系列全新的魂师世界篇章，讲述新大陆上武魂觉醒、魂环猎取与势力争锋的故事，汇集人物设定、剧情解析与世界观介绍。">
+<meta name="keywords" content="斗罗大陆之涅荡大陆,魂师,武魂,魂环,新大陆">
+<meta name="author" content="涅荡大陆官方站">
+<meta name="theme-color" content="#1c2b5a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "斗罗大陆之涅荡大陆",
+  "url": "https://www.niedangdalu.example",
+  "description": "斗罗大陆之涅荡大陆魂师世界官方站，介绍涅荡大陆的武魂体系、魂环修炼、势力格局与人物剧情。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "涅荡大陆官方站",
+    "foundingDate": "2026-12-03"
+  }
+}
+</script>
+<style>
+:root{
+  --main:#1c2b5a;
+  --main-2:#2f4a8c;
+  --accent:#c9a227;
+  --accent-2:#e8c65a;
+  --spirit:#3fa9c9;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --ink:#1a2033;
+  --ink-2:#4a546b;
+  --line:#dfe4ef;
+  --shadow:0 8px 26px rgba(28,43,90,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+::selection{background:var(--accent);color:#1a2033}
+:focus-visible{outline:3px solid var(--spirit);outline-offset:3px;border-radius:6px}
+
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(120deg,var(--main) 0%,var(--main-2) 70%,#3a5aa8 100%);
+  color:#eef2fb;
+  font-size:.85rem;
+}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:38px;flex-wrap:wrap}
+.topbar .tagline{opacity:.9}
+.topbar .topnav{display:flex;gap:18px;flex-wrap:wrap}
+.topbar .topnav a{opacity:.85;transition:opacity .2s,color .2s}
+.topbar .topnav a:hover,.topbar .topnav a:focus-visible{opacity:1;color:var(--accent-2)}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 14px rgba(28,43,90,.05);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--main)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,var(--accent-2),var(--accent) 45%,var(--main-2) 100%);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(28,43,90,.22);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:.14em}
+nav.mainnav ul{display:flex;gap:6px}
+nav.mainnav a{
+  display:block;padding:8px 14px;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:#eef1f9;color:var(--main)}
+nav.mainnav a.active{background:var(--main);color:#fff}
+.menu-btn{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:11px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--main);position:relative;transition:.25s}
+.menu-btn span::before,.menu-btn span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--main);transition:.25s;
+}
+.menu-btn span::before{top:-6px}
+.menu-btn span::after{top:6px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#f6f8ff;overflow:hidden;
+  background:linear-gradient(115deg,rgba(20,32,68,.96) 0%,rgba(31,51,105,.9) 55%,rgba(45,74,146,.82) 100%),
+    url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 82% 18%,rgba(201,162,39,.35),transparent 42%),
+             radial-gradient(circle at 12% 88%,rgba(63,169,201,.28),transparent 45%);
+}
+.hero-inner{position:relative;z-index:2;padding:74px 0 82px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.18em;
+  color:var(--accent-2);border:1px solid rgba(232,198,90,.5);border-radius:999px;padding:5px 14px;margin-bottom:20px;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.35;font-weight:800;letter-spacing:.01em;margin-bottom:18px}
+.hero h1 em{color:var(--accent-2);font-style:normal}
+.hero p.lead{color:#d5ddf0;font-size:1.02rem;max-width:34em;margin-bottom:26px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:12px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--accent),var(--accent-2));color:#22283a;box-shadow:0 8px 22px rgba(201,162,39,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,162,39,.44)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:14px;
+  padding:16px 18px;backdrop-filter:blur(4px);transition:.25s;
+}
+.stat:hover{background:rgba(255,255,255,.16);transform:translateY(-3px)}
+.stat b{display:block;font-size:1.5rem;color:var(--accent-2);letter-spacing:.02em}
+.stat span{font-size:.82rem;color:#cfd8ec}
+
+/* 通用区块 */
+section.block{padding:68px 0}
+section.block.alt{background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.75rem;letter-spacing:.2em;color:var(--main-2);
+  font-weight:700;margin-bottom:10px;border-left:3px solid var(--accent);padding-left:10px;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);color:var(--main);font-weight:800;line-height:1.45;margin-bottom:10px}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .26s,box-shadow .26s,border-color .26s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(28,43,90,.15);border-color:#c6d0e6}
+.card figure{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e9edf6}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:12px;left:12px;background:rgba(28,43,90,.9);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;letter-spacing:.06em;
+}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.06rem;color:var(--main);font-weight:700;line-height:1.5}
+.card p{font-size:.92rem;color:var(--ink-2);flex:1}
+.card .meta{display:flex;gap:14px;font-size:.78rem;color:#7b869c;flex-wrap:wrap;margin-top:4px}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 18px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main-2);color:var(--main)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main);box-shadow:0 6px 16px rgba(28,43,90,.22)}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 世界板块 */
+.world-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+.world-text h2{font-size:clamp(1.35rem,2.8vw,1.8rem);color:var(--main);margin-bottom:14px;line-height:1.45}
+.world-text p{color:var(--ink-2);margin-bottom:14px;font-size:.97rem}
+.world-list li{
+  display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.94rem;color:var(--ink-2);
+}
+.world-list li:last-child{border-bottom:0}
+.world-list b{color:var(--main);flex:0 0 auto;min-width:6.5em}
+.world-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.world-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .6s}
+.world-img:hover img{transform:scale(1.04)}
+.world-img figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:26px 20px 16px;color:#fff;font-size:.85rem;
+  background:linear-gradient(transparent,rgba(16,24,48,.86));
+}
+
+/* 排行 */
+.rank-list{display:flex;flex-direction:column;gap:12px;counter-reset:rank}
+.rank-item{
+  display:grid;grid-template-columns:52px 1fr auto;gap:16px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;transition:.22s;
+}
+.rank-item:hover{border-color:#c6d0e6;box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-item .no{
+  font-weight:800;font-size:1.15rem;color:var(--main-2);text-align:center;
+  background:#eef1f9;border-radius:10px;padding:6px 0;
+}
+.rank-item .no.top{background:linear-gradient(120deg,var(--accent),var(--accent-2));color:#22283a}
+.rank-item h3{font-size:1rem;color:var(--main);margin-bottom:2px}
+.rank-item p{font-size:.85rem;color:var(--ink-2)}
+.rank-item .score{font-weight:700;color:var(--accent);font-size:.95rem;white-space:nowrap}
+
+/* 互动数字 */
+.engage{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.mini-btn{
+  border:1px solid var(--line);background:#f8fafd;color:var(--ink-2);border-radius:999px;
+  padding:6px 14px;font-size:.8rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:6px;
+}
+.mini-btn:hover{border-color:var(--main-2);color:var(--main);background:#eef1f9}
+.mini-btn.liked{background:#fdf3d7;border-color:var(--accent);color:#8a6a10;font-weight:600}
+.mini-btn.saved{background:#e6f4f8;border-color:var(--spirit);color:#1d6d80;font-weight:600}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:12px;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:#c0cbe2;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 52px 18px 20px;font-size:.98rem;
+  font-weight:600;color:var(--main);cursor:pointer;position:relative;line-height:1.6;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--accent);transition:transform .25s;font-weight:400;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a .inner{padding:0 20px 18px}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;
+  background:rgba(16,24,48,.55);backdrop-filter:blur(3px);
+}
+.modal.show{display:flex;animation:fadeIn .22s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:28px;position:relative;
+  box-shadow:0 26px 60px rgba(16,24,48,.35);max-height:86vh;overflow:auto;animation:popIn .24s ease;
+}
+@keyframes popIn{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{color:var(--main);font-size:1.15rem;margin-bottom:12px}
+.modal-box p{font-size:.94rem;color:var(--ink-2);margin-bottom:14px}
+.modal-box ul{font-size:.92rem;color:var(--ink-2);display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.modal-close{
+  position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;cursor:pointer;font-size:1.1rem;color:var(--ink-2);transition:.2s;
+}
+.modal-close:hover{background:#eef1f9;color:var(--main)}
+.modal-box .field{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-family:inherit;font-size:.92rem;margin-bottom:14px;color:var(--ink)}
+.modal-box .field:focus{outline:2px solid var(--spirit);outline-offset:1px;border-color:transparent}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:120;
+  background:var(--main);color:#fff;padding:12px 24px;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(16,24,48,.35);opacity:0;pointer-events:none;transition:.3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--main);color:#fff;box-shadow:0 10px 24px rgba(28,43,90,.32);z-index:60;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;font-size:1.1rem;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--main-2)}
+
+/* 订阅条 */
+.newsletter{
+  background:linear-gradient(120deg,var(--main),#2a4180 60%,#3a5aa8);color:#eef2fb;
+  border-radius:20px;padding:38px 34px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
+  box-shadow:var(--shadow);
+}
+.newsletter h2{font-size:1.4rem;margin-bottom:8px;color:#fff}
+.newsletter p{font-size:.92rem;color:#d3dcf0}
+.newsletter form{display:flex;gap:10px;flex-wrap:wrap}
+.newsletter input{
+  flex:1 1 200px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  border-radius:11px;padding:12px 16px;color:#fff;font-family:inherit;font-size:.92rem;
+}
+.newsletter input::placeholder{color:#b9c5de}
+.newsletter input:focus{outline:2px solid var(--accent-2);outline-offset:1px}
+
+/* 页脚 */
+footer.site-foot{background:#131c36;color:#b9c4dc;padding:52px 0 26px;font-size:.9rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;margin-bottom:34px}
+.site-foot h4{color:#fff;font-size:.98rem;margin-bottom:14px;font-weight:700}
+.site-foot p{color:#94a2be;line-height:1.85;font-size:.88rem}
+.site-foot ul{display:flex;flex-direction:column;gap:9px}
+.site-foot ul a{color:#94a2be;transition:color .2s}
+.site-foot ul a:hover,.site-foot ul a:focus-visible{color:var(--accent-2)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:20px;display:flex;
+  justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#7f8daa;
+}
+.foot-bottom a{color:#a9b6d0}
+.foot-bottom a:hover{color:var(--accent-2)}
+
+/* 搜索 */
+.search-wrap{position:relative;display:flex;gap:8px;max-width:420px;margin-bottom:26px}
+.search-wrap input{
+  flex:1;border:1px solid var(--line);border-radius:11px;padding:11px 16px;font-family:inherit;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--spirit);outline-offset:1px;border-color:transparent}
+.search-wrap .clear-btn{
+  border:1px solid var(--line);background:#fff;border-radius:11px;padding:0 16px;cursor:pointer;
+  color:var(--ink-2);font-size:.85rem;transition:.2s;
+}
+.search-wrap .clear-btn:hover{background:#eef1f9;color:var(--main)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px;padding:56px 0 64px}
+  .world-grid{grid-template-columns:1fr;gap:26px}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:26px}
+  .newsletter{grid-template-columns:1fr;padding:30px 26px}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-btn{display:flex}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:0 14px 24px rgba(28,43,90,.1);
+  }
+  nav.mainnav.open{max-height:340px}
+  nav.mainnav ul{flex-direction:column;padding:12px 20px 18px;gap:4px}
+  nav.mainnav a{padding:12px 14px}
+  .head-inner{position:relative}
+  section.block{padding:48px 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .rank-item{grid-template-columns:44px 1fr;gap:12px}
+  .rank-item .score{grid-column:2;justify-self:start;color:var(--accent)}
+  .topbar .topnav{font-size:.8rem;gap:12px}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .to-top{right:14px;bottom:16px;width:44px;height:44px}
+  .modal-box{padding:22px}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .logo{font-size:1rem}
+  .logo .mark{width:34px;height:34px;border-radius:10px}
+  .foot-grid{grid-template-columns:1fr}
+  .newsletter form .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span class="tagline">魂师世界资讯站 · 涅荡大陆篇章持续更新</span>
+    <nav class="topnav" aria-label="快捷导航">
+      <a href="#world">世界观</a>
+      <a href="#figures">人物档案</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="斗罗大陆之涅荡大陆 首页">
+      <span class="mark" aria-hidden="true">涅</span>
+      <span>斗罗大陆之涅荡大陆
+        <small>NIEDANG CONTINENT</small>
+      </span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#world" class="active">世界观</a></li>
+        <li><a href="#chapters">篇章速览</a></li>
+        <li><a href="#figures">人物档案</a></li>
+        <li><a href="#rank">魂师排行</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">全新大陆 · 武魂再临</span>
+        <h1>斗罗大陆之涅荡大陆：<em>魂师世界</em>的第二重奏</h1>
+        <p class="lead">当旧大陆的魂环传说渐成史诗，一片被称作涅荡大陆的新疆域在海雾中浮现。这里武魂觉醒的规律被重新书写，魂环猎取的伦理被反复追问，势力与信仰在同一片天空下彼此碰撞。斗罗大陆之涅荡大陆并不是旧故事的续写，而是一次从根基出发的重构。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#world">进入世界观</a>
+          <a class="btn btn-ghost" href="#figures">查看人物档案</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="涅荡大陆关键数据">
+        <div class="stat"><b>7</b><span>大陆主魂域</span></div>
+        <div class="stat"><b>108</b><span>已知武魂谱系</span></div>
+        <div class="stat"><b>24</b><span>核心魂师势力</span></div>
+        <div class="stat"><b>9</b><span>魂环等级阶梯</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section class="block" id="world">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">WORLDVIEW</span>
+        <h2>涅荡大陆的世界观：武魂、魂环与魂域的三角结构</h2>
+        <p>涅荡大陆的核心设定并不复杂，却足够深邃：武魂决定天赋的起点，魂环决定成长的路径，而魂域决定一个人最终站立的立场。三者在斗罗大陆之涅荡大陆中彼此牵制，构成了几乎所有冲突的源头。</p>
+      </div>
+      <div class="world-grid">
+        <div class="world-text">
+          <h2>一片被海雾切开的大陆</h2>
+          <p>涅荡大陆被称作大陆，地理上却更像一片彼此连通的群岛带。中央的潮脊高地终年雾气不散，是整个大陆武魂觉醒率最高的区域；向东西两侧延伸，分别是盛产力量型武魂的裂岩原和以控制系闻名的镜湖泽。北方的雪线之上，只有最坚韧的魂师才敢长期驻留。</p>
+          <p>与旧大陆不同，涅荡大陆的魂环并非只能在魂兽身上获得。这里存在一种名为「涅息」的地脉能量，能在特定时刻凝成天然魂环，被魂师称为「无主之环」。这一设定让魂师与魂兽的关系从单纯的猎取，转向了索取与馈赠之间的博弈，也让斗罗大陆之涅荡大陆拥有了更复杂的伦理层次。</p>
+          <ul class="world-list">
+            <li><b>武魂品阶</b>以「初醒、凝形、显化、灵契」四阶划分，决定魂师吸收魂环的稳定性。</li>
+            <li><b>魂环来源</b>分为猎环、涅息自然环与传承环三种，各有代价与限制。</li>
+            <li><b>魂域制度</b>七大魂域各自拥有独立的魂师登记体系，跨界作战需持通行魂印。</li>
+            <li><b>魂力潮汐</b>每季涨落一次，潮汐高峰期吸收魂环的成功率可提升约两成。</li>
+          </ul>
+        </div>
+        <figure class="world-img">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1100&q=70" alt="涅荡大陆夜空下的魂力潮汐与中央潮脊高地全景" loading="lazy">
+          <figcaption>潮脊高地：涅荡大陆武魂觉醒率最高的区域，也是魂力潮汐最先抵达的地方。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 篇章速览 -->
+  <section class="block alt" id="chapters">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">CHAPTERS</span>
+        <h2>篇章速览：斗罗大陆之涅荡大陆的三幕结构</h2>
+        <p>整个故事被划分为「初醒」「潮涌」「涅变」三幕。每一幕都围绕一次关于魂环归属的重大抉择展开，人物的立场也随之被重新定义。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="篇章类型筛选">
+        <button class="chip active" data-filter="all">全部篇章</button>
+        <button class="chip" data-filter="awaken">武魂觉醒</button>
+        <button class="chip" data-filter="hunt">魂环猎取</button>
+        <button class="chip" data-filter="faction">势力争锋</button>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="chapterSearch" placeholder="搜索篇章关键词，如：镜湖、裂岩、涅息" aria-label="搜索篇章">
+        <button class="clear-btn" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="grid-3" id="chapterGrid">
+        <article class="card" data-cat="awaken" data-keywords="初醒潮脊武魂觉醒">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="潮脊高地上少年魂师第一次武魂初醒的晨曦场景" loading="lazy">
+            <span class="badge">第一幕 · 初醒</span>
+          </figure>
+          <div class="body">
+            <h3>潮脊之上的第一个魂环</h3>
+            <p>少年在潮脊高地的石碑前完成武魂初醒，武魂显化为罕见的「雾枝」，一种兼具感知与束缚能力的植物系武魂。第一个魂环来自涅息自然环，代价是他必须在此后三年内每年回到潮脊一次。</p>
+            <div class="meta"><span>武魂觉醒</span><span>潮脊高地</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="128" type="button">♡ <span>128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hunt" data-keywords="裂岩原魂环猎取力量型">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="裂岩原峡谷中魂师追踪力量型魂兽的猎环现场" loading="lazy">
+            <span class="badge">第二幕 · 潮涌</span>
+          </figure>
+          <div class="body">
+            <h3>裂岩原的猎环争议</h3>
+            <p>裂岩原的力量型魂兽数量骤减，当地魂师公会提出限猎令。主张猎环的一派认为魂师成长不能停滞，反对者则指出涅息自然环已足够支撑中低阶魂师。这场争论成为斗罗大陆之涅荡大陆中最具现实感的一段冲突。</p>
+            <div class="meta"><span>魂环猎取</span><span>裂岩原</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="96" type="button">♡ <span>96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="faction" data-keywords="镜湖泽控制系势力争锋">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="镜湖泽水面上控制系魂师对峙的势力会议场景" loading="lazy">
+            <span class="badge">第二幕 · 潮涌</span>
+          </figure>
+          <div class="body">
+            <h3>镜湖泽的七席会议</h3>
+            <p>镜湖泽的七大控制系家族在湖心塔召开七席会议，讨论是否向中央魂域开放魂环交易。会议持续十七日，最终以四比三通过有限开放决议。这一决议被视为涅荡大陆魂师经济体系的转折点。</p>
+            <div class="meta"><span>势力争锋</span><span>镜湖泽</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="152" type="button">♡ <span>152</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="awaken" data-keywords="雪线武魂变异冰系">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="涅荡大陆北方雪线上冰系武魂变异觉醒的雪原画面" loading="lazy">
+            <span class="badge">第三幕 · 涅变</span>
+          </figure>
+          <div class="body">
+            <h3>雪线上的变异武魂</h3>
+            <p>北方雪线出现一名武魂变异者，其武魂「霜喙」在第一魂环未成时便显化出类魂技效果。各方势力迅速派遣观察者，关于变异武魂该被保护还是被监管的讨论，贯穿整个第三幕。</p>
+            <div class="meta"><span>武魂觉醒</span><span>北境雪线</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="211" type="button">♡ <span>211</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="faction" data-keywords="中央魂域魂印通行魂师登记">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="中央魂域魂师登记处与魂印通行制度展示" loading="lazy">
+            <span class="badge">第三幕 · 涅变</span>
+          </figure>
+          <div class="body">
+            <h3>中央魂域的魂印通行令</h3>
+            <p>为防止跨界猎环失控，中央魂域推行魂印通行令，要求所有跨域魂师登记武魂与魂环信息。支持者视之为秩序的开端，反对者则担心个人信息被势力垄断。斗罗大陆之涅荡大陆借此把制度与自由的议题推到台前。</p>
+            <div class="meta"><span>势力争锋</span><span>中央魂域</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="187" type="button">♡ <span>187</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hunt" data-keywords="涅息自然环潮汐无主之环">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="魂力潮汐高峰时涅荡大陆自然凝成的无主魂环光带" loading="lazy">
+            <span class="badge">第三幕 · 涅变</span>
+          </figure>
+          <div class="body">
+            <h3>无主之环的潮汐时刻</h3>
+            <p>每当魂力潮汐达到顶峰，涅荡大陆的某些地脉会凝出无主之环。第三幕中，一场罕见的双潮汐在同一月内出现，数以百计的魂师涌向潮脊高地。秩序的边界在此刻被彻底检验。</p>
+            <div class="meta"><span>魂环猎取</span><span>涅息地脉</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="263" type="button">♡ <span>263</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的篇章，试试其他关键词，或点击「全部篇章」查看完整列表。</div>
+    </div>
+  </section>
+
+  <!-- 人物档案 -->
+  <section class="block" id="figures">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">CHARACTERS</span>
+        <h2>人物档案：涅荡大陆上的六种魂师立场</h2>
+        <p>斗罗大陆之涅荡大陆中的人物并不以强弱区分，而以立场区分。以下六位核心人物分别代表了六种对魂环与魂域秩序的不同理解。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="潮脊出身的植物系魂师雾枝掌控者的少年形象" loading="lazy">
+            <span class="badge">感知识流</span>
+          </figure>
+          <div class="body">
+            <h3>陆知遥 · 雾枝</h3>
+            <p>出身潮脊高地，武魂「雾枝」属于感知与束缚双系。她主张魂师应以涅息自然环为主，反对在潮汐期过度猎环。其观点在年轻魂师中拥有大批拥趸，也被裂岩原的猎环一派视为理想主义者。</p>
+            <div class="meta"><span>植物系</span><span>潮脊高地</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="342" type="button">♡ <span>342</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="裂岩原力量型魂师岩脉守护者手持魂器的形象" loading="lazy">
+            <span class="badge">力量之守</span>
+          </figure>
+          <div class="body">
+            <h3>唐砚 · 岩脉</h3>
+            <p>裂岩原魂师公会的年轻执事，武魂「岩脉」赋予他极强的防御与爆发能力。他并不反对限猎令本身，却坚持魂师的成长必须有可控的猎环通道，因此在七席会议上成为关键的摇摆票。</p>
+            <div class="meta"><span>力量系</span><span>裂岩原</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="288" type="button">♡ <span>288</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70" alt="镜湖泽控制系家族传人手持水镜魂器的优雅形象" loading="lazy">
+            <span class="badge">控制之眼</span>
+          </figure>
+          <div class="body">
+            <h3>沈镜初 · 水镜</h3>
+            <p>镜湖泽七大家族之一沈氏的传人，武魂「水镜」可通过水面倒影复制对手的部分魂技轨迹。她在七席会议上投下关键一票，支持有限开放魂环交易，也由此成为众多争议的中心人物。</p>
+            <div class="meta"><span>控制系</span><span>镜湖泽</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="415" type="button">♡ <span>415</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="中央魂域登记官身着魂印制服审查通行令的形象" loading="lazy">
+            <span class="badge">秩序之印</span>
+          </figure>
+          <div class="body">
+            <h3>顾行川 · 魂印</h3>
+            <p>中央魂域登记官，武魂「魂印」可在短时间内标记目标魂力流向。他是魂印通行令的主要起草者，认为没有登记的魂师世界必然走向失控。他并不冷酷，只是坚信秩序优先于自由。</p>
+            <div class="meta"><span>制度系</span><span>中央魂域</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="176" type="button">♡ <span>176</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="北方雪线武魂变异者霜喙少女立于风雪中的身影" loading="lazy">
+            <span class="badge">变异之喙</span>
+          </figure>
+          <div class="body">
+            <h3>北棠 · 霜喙</h3>
+            <p>北境雪线的武魂变异者，在第一魂环未成时便可施展类魂技。她的存在让三大势力同时派出观察者。她本人对势力的兴趣不大，只想弄清自己的武魂究竟是天赐，还是某种未完成的缺陷。</p>
+            <div class="meta"><span>变异系</span><span>北境雪线</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="506" type="button">♡ <span>506</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="涅息地脉研究者手持魂力潮汐图谱的学者形象" loading="lazy">
+            <span class="badge">潮汐之知</span>
+          </figure>
+          <div class="body">
+            <h3>苏澜 · 潮汐图谱</h3>
+            <p>涅息地脉的研究者，武魂「潮汐图谱」能感知地脉能量的涨落。她绘制了涅荡大陆第一份完整的魂力潮汐图，这份图谱后来成为所有魂域制定猎环窗口期的依据，也让她被各方争相拉拢。</p>
+            <div class="meta"><span>研究系</span><span>涅息地脉</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="398" type="button">♡ <span>398</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 魂师排行 -->
+  <section class="block alt" id="rank">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">RANKING</span>
+        <h2>魂师排行：涅荡大陆当前实力序列</h2>
+        <p>以下序列依据魂环数量、武魂品阶与实战记录综合评定，由中央魂域登记处每季更新。排名并不代表绝对的强弱，尤其在涅息自然环普及之后，实战中的组织能力逐渐成为关键变量。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="no top">01</span>
+          <div>
+            <h3>沈镜初 · 水镜</h3>
+            <p>控制系巅峰，镜湖泽七席会议关键票，擅长以倒影复制魂技轨迹扭转战局。</p>
+          </div>
+          <span class="score">评定 97.6</span>
+        </div>
+        <div class="rank-item">
+          <span class="no top">02</span>
+          <div>
+            <h3>北棠 · 霜喙</h3>
+            <p>变异武魂持有者，第一魂环未成即具类魂技效果，成长上限尚未测定。</p>
+          </div>
+          <span class="score">评定 96.2</span>
+        </div>
+        <div class="rank-item">
+          <span class="no top">03</span>
+          <div>
+            <h3>唐砚 · 岩脉</h3>
+            <p>裂岩原魂师公会执事，攻防兼备，是限猎令争论中的关键斡旋者。</p>
+          </div>
+          <span class="score">评定 93.8</span>
+        </div>
+        <div class="rank-item">
+          <span class="no">04</span>
+          <div>
+            <h3>陆知遥 · 雾枝</h3>
+            <p>感知与束缚双系，擅长群体控制，主张以自然环为主，人气居高不下。</p>
+          </div>
+          <span class="score">评定 91.4</span>
+        </div>
+        <div class="rank-item">
+          <span class="no">05</span>
+          <div>
+            <h3>苏澜 · 潮汐图谱</h3>
+            <p>地脉研究者，战斗力非其长项，但潮汐预判能力对团队价值极高。</p>
+          </div>
+          <span class="score">评定 89.1</span>
+        </div>
+        <div class="rank-item">
+          <span class="no">06</span>
+          <div>
+            <h3>顾行川 · 魂印</h3>
+            <p>魂力标记与追踪专精，单挑非其所长，制度影响力位居全大陆前列。</p>
+          </div>
+          <span class="score">评定 87.5</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动与观点 -->
+  <section class="block" id="insight">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">INSIGHTS</span>
+        <h2>世界观解析：涅荡大陆最值得讨论的三个议题</h2>
+        <p>斗罗大陆之涅荡大陆之所以值得反复阅读，在于它把魂师世界的规则当作社会议题来讨论。以下三点，是读者与研究者讨论最集中的地方。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="魂力潮汐下的涅息地脉与魂师自然环共生景象" loading="lazy">
+            <span class="badge">议题一</span>
+          </figure>
+          <div class="body">
+            <h3>猎环还是共生：魂环来源的伦理转向</h3>
+            <p>涅息自然环的存在，让魂师不必以猎杀魂兽为唯一路径。表面上看这是善意的设定，实际上却把选择权交还给了魂师群体本身。是否需要牺牲，取决于个体能否等待潮汐。斗罗大陆之涅荡大陆用这一设定，把成长的速度与代价摆在了同一天平上，也让每一次魂环获取都带上道德判断。</p>
+            <div class="meta"><span>世界观解析</span><span>魂环伦理</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="231" type="button">♡ <span>231</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="#insight" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=70" alt="中央魂域魂印通行令制度下的魂师登记与审查场景" loading="lazy">
+            <span class="badge">议题二</span>
+          </figure>
+          <div class="body">
+            <h3>登记还是自由：魂印通行令的两难</h3>
+            <p>魂印通行令的初衷是遏制跨域猎环失控，但它同时意味着所有魂师都必须公开武魂与魂环信息。中央魂域认为这是必要的成本，边远魂域却担心信息被用于垄断。斗罗大陆之涅荡大陆没有给出标准答案，而是让人物在具体处境中做选择，顾行川与陆知遥的分歧正源于此。</p>
+            <div class="meta"><span>世界观解析</span><span>制度与自由</span></div>
+            <div class="engage">
+              <button class="mini-btn like-btn" data-count="194" type="button">♡ <span>194</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="#insight" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答：关于斗罗大陆之涅荡大陆</h2>
+        <p>以下是读者最常提出的问题，答案基于当前已公开的世界观设定与篇章内容整理。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">斗罗大陆之涅荡大陆与原有斗罗系列是什么关系？</button>
+          <div class="faq-a"><div class="inner">涅荡大陆是同一魂师世界观下的全新篇章，保留了武魂、魂环、魂力等基础设定，但把故事舞台移至一片被海雾切开的新大陆。它不依赖旧剧情推进，读者可以从头进入，也不会因为没看过前作而失去理解线索。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">什么是涅息自然环，它和猎取魂环有何不同？</button>
+          <div class="faq-a"><div class="inner">涅息自然环由大陆地脉在魂力潮汐高峰期自然凝成，不需要猎杀魂兽。它的优势在于代价可控，劣势是出现时间与地点难以预测，且品阶上限不如高阶魂兽魂环。猎环依然存在，但不再是唯一路径，这也是涅荡大陆伦理讨论的起点。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">魂印通行令会不会限制魂师的自由？</button>
+          <div class="faq-a"><div class="inner">这取决于立场。中央魂域认为登记能遏制跨域猎环失控，边远魂域则担心信息被垄断。故事中并没有把任何一方写成反派，而是让顾行川与陆知遥各自承担选择的后果，留给读者自行判断。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">北棠的变异武魂为什么备受关注？</button>
+          <div class="faq-a"><div class="inner">因为她在第一魂环尚未形成时，就能够施展类似魂技的效果，这在整个涅荡大陆的武魂记录中都极为罕见。三大势力因此同时派出观察者，但北棠本人更在意的是自己的武魂究竟是天赋还是缺陷。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">魂力潮汐多久出现一次，对魂师有何影响？</button>
+          <div class="faq-a"><div class="inner">正常情况下一季涨落一次，高峰期间吸收魂环的成功率可提升约两成。第三幕中出现的双潮汐属于罕见现象，也因此引发了大量魂师涌向潮脊高地的秩序问题。苏澜绘制的潮汐图谱是当前最权威的预判依据。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="block" id="subscribe">
+    <div class="container">
+      <div class="newsletter">
+        <div>
+          <h2>订阅涅荡大陆魂师通讯</h2>
+          <p>每季魂力潮汐到来之前，我们会发送一份简讯，包含潮汐窗口期、新增自然环记录与魂域制度变动。斗罗大陆之涅荡大陆的最新篇章也会在第一时间同步。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>斗罗大陆之涅荡大陆</h4>
+        <p>一片被海雾切开的新大陆，武魂、魂环与魂域在此重新排列。我们记录涅荡大陆的每一次潮汐、每一位魂师与每一场关于秩序的争论，让这个魂师世界拥有可被长久讨论的细节。</p>
+      </div>
+      <div>
+        <h4>浏览导航</h4>
+        <ul>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#chapters">篇章速览</a></li>
+          <li><a href="#figures">人物档案</a></li>
+          <li><a href="#rank">魂师排行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>魂域索引</h4>
+        <ul>
+          <li><a href="#world">潮脊高地</a></li>
+          <li><a href="#world">裂岩原</a></li>
+          <li><a href="#world">镜湖泽</a></li>
+          <li><a href="#world">中央魂域</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与互动</h4>
+        <ul>
+          <li><a href="#" id="submitEntry">投稿入口</a></li>
+          <li><a href="#" id="reportEntry">内容反馈</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅通讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 斗罗大陆之涅荡大陆 · 魂师世界资讯站 · 本站内容为世界观设定整理</span>
+      <span><a href="#top">回到页首</a> · 更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 通用弹窗 -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainnav = document.getElementById('mainnav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      mainnav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        btn.innerHTML = '♥ <span>' + (base+1) + '</span>';
+        btn.classList.add('liked');
+        showToast('已为这条内容点赞');
+      } else {
+        btn.innerHTML = '♡ <span>' + base + '</span>';
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + (btn.dataset.link || '');
+      function done(){
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '⧉ 复制链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  /* 篇章筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#chapterGrid .card');
+  var searchInput = document.getElementById('chapterSearch');
+  var clearSearch = document.getElementById('clearSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var queryOk = !currentQuery || text.indexOf(currentQuery) !== -1;
+      var show = catOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    currentQuery = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  var submitEntry = document.getElementById('submitEntry');
+  submitEntry.addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('投稿入口', '<p>欢迎向涅荡大陆魂师通讯投稿。我们接受世界观解析、人物点评与魂域见闻三类内容，请附上您的笔名与联系方式。</p>' +
+      '<input class="field" id="entryTitle" placeholder="投稿标题" aria-label="投稿标题">' +
+      '<input class="field" id="entryContact" placeholder="联系方式（邮箱或社交账号）" aria-label="联系方式">' +
+      '<button class="btn btn-primary" id="entrySend" type="button">提交投稿</button>');
+    document.getElementById('entrySend').addEventListener('click', function(){
+      var t = document.getElementById('entryTitle').value.trim();
+      if(!t){ showToast('请填写投稿标题'); return; }
+      closeModal();
+      showToast('投稿已提交，我们会尽快与您联系');
+    });
+  });
+
+  var reportEntry = document.getElementById('reportEntry');
+  reportEntry.addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈', '<p>如果发现内容与设定不一致，或希望补充魂域细节，请告诉我们。我们会在下一次内容更新中核对。</p>' +
+      '<ul><li>设定冲突</li><li>信息缺漏</li><li>表述错误</li></ul>' +
+      '<button class="btn btn-primary" id="reportSend" type="button">提交反馈</button>');
+    document.getElementById('reportSend').addEventListener('click', function(){
+      closeModal();
+      showToast('反馈已收到，感谢您的校对');
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('subEmail').value = '';
+    showToast('订阅成功，潮汐简讯将发送至您的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（滚动监听） */
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = document.querySelectorAll('nav.mainnav a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
